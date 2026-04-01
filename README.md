@@ -11,7 +11,11 @@ Built for:
 ---
 
 <p align="center">
+<p align="center">
   <a href="https://minsoft.io">
+    <img src="https://img.shields.io/badge/TRY%20IT-FREE-blue?style=for-the-badge" />
+  </a>
+</p>
     <img src="https://img.shields.io/badge/TRY%20IT-FREE-blue?style=for-the-badge" />
   </a>
 </p>
